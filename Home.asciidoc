@@ -1,0 +1,7 @@
+Welcome to the SWC-Devices wiki!
+
+Posting stl files for 3d printing cloth mask pleaters. 
+Normally I would fff print these on their sides, 100% fill, .20mm layers for best results. 
+
+Hope these help somewhere.
+wescorp at gmail dot com
